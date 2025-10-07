@@ -1,13 +1,151 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Pramos Tour</title>
+    <meta name="description" content="Site de viagens fictício.">
+    <meta name="author" content="Pedro Henrique De Oliveira Ramos">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <script src="app.js" defer></script>
 </head>
-<body>
-    <h1>Olá mundo</h1>
+
+<body style="font-family: 'Poppins', sans-serif;">
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+            <div class="container">
+                <a class="navbar-brand p-0" href="#">
+                    <img src="images/pramoslogo.png" alt="Logo Pramos Tour" style="width: 200px; height: 112px; object-fit: contain;">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#">Locais Mais Visitados</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#">Passagens Baratas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#">Trabalhe Conosco</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <nav class="d-flex justify-content-center my-4">
+        <input type="search" class="form-control w-50" placeholder="Pesquise seu destino">
+    </nav>
+
+    <section class="py-4">
+        <div class="container">
+            <h2 class="text-center mb-4">Precisa de ideias de passeios?</h2>
+            <div class="row gx-2 gy-4 justify-content-center">
+                <div class="col-12 col-sm-6 col-lg-4 d-flex justify-content-center">
+                    <div class="card h-100" style="width: 22rem;">
+                        <img src="images/ouropreto.JPG" class="card-img-top" alt="Passeio 1">
+                        <div class="card-body text-center">
+                            <p class="card-title fw-bold">Ouro Preto (MG)</p>
+                            <p class="card-text">Ouro Preto, primeira cidade brasileira reconhecida pela UNESCO, encanta pelo seu centro histórico repleto de arte barroca, igrejas imponentes e casarões coloniais. Foi o epicentro do ciclo do ouro e preserva ruas que contam a história do Brasil colonial.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 d-flex justify-content-center">
+                    <div class="card h-100" style="width: 22rem;">
+                        <img src="images/olinda.jpg" class="card-img-top" alt="Passeio 2">
+                        <div class="card-body text-center">
+                            <p class="card-title fw-bold">Olinda (PE)</p>
+                            <p class="card-text">Olinda se destaca por sua arquitetura colonial preservada e pelo Carnaval, considerado Patrimônio Imaterial da Humanidade, onde música, cores e tradição se misturam em um espetáculo vibrante de alegria.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 d-flex justify-content-center">
+                    <div class="card h-100" style="width: 22rem;">
+                        <img src="images/paraty.JPG" class="card-img-top" alt="Passeio 3">
+                        <div class="card-body text-center">
+                            <p class="card-title fw-bold">Paraty (RJ)</p>
+                            <p class="card-text">Paraty, cidade histórica com ruas de pedra e casario colonial, é famosa por sua beleza natural e patrimônio cultural. Além das praias e cachoeiras, sedia a Festa Literária Internacional (Flip).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 d-flex justify-content-center">
+                    <div class="card h-100" style="width: 22rem;">
+                        <img src="images/saoluis.jpg" class="card-img-top" alt="Passeio 4">
+                        <div class="card-body text-center">
+                            <p class="card-title fw-bold">São Luís (MA)</p>
+                            <p class="card-text">São Luís impressiona com casarões coloniais, azulejos decorativos e ruas de paralelepípedo. A cidade mantém viva sua cultura tradicional, com música, dança e festivais que celebram séculos de história.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 d-flex justify-content-center">
+                    <div class="card h-100" style="width: 22rem;">
+                        <img src="images/salvador.jpg" class="card-img-top" alt="Passeio 5">
+                        <div class="card-body text-center">
+                            <p class="card-title fw-bold">Salvador (BA)</p>
+                            <p class="card-text">Salvador, primeira capital do Brasil, é um polo cultural vibrante. Seu centro histórico, o Pelourinho, preserva casarões e igrejas barrocas, enquanto a cultura afro-brasileira se manifesta na música e na gastronomia.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 d-flex justify-content-center">
+                    <div class="card h-100" style="width: 22rem;">
+                        <img src="images/diamantina.jpg" class="card-img-top" alt="Passeio 6">
+                        <div class="card-body text-center">
+                            <p class="card-title fw-bold">Diamantina (MG)</p>
+                            <p class="card-text">Diamantina é conhecida por seu patrimônio cultural e arquitetura colonial. Suas ruas de pedra e festivais tradicionais oferecem uma autêntica experiência da história e cultura mineira.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 d-flex justify-content-center">
+                    <div class="card h-100" style="width: 22rem;">
+                        <img src="images/goias.jpg" class="card-img-top" alt="Passeio 7">
+                        <div class="card-body text-center">
+                            <p class="card-title fw-bold">Goiás (GO)</p>
+                            <p class="card-text">Goiás preserva seu centro histórico com casarões e igrejas do século XVIII. É famosa pela Procissão do Fogaréu e pela atmosfera colonial que encanta os visitantes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 d-flex justify-content-center">
+                    <div class="card h-100" style="width: 22rem;">
+                        <img src="images/alcantara.jpg" class="card-img-top" alt="Passeio 8">
+                        <div class="card-body text-center">
+                            <p class="card-title fw-bold">Alcântara (MA)</p>
+                            <p class="card-text">Alcântara é uma cidade histórica com ruas de pedra, igrejas e casarões coloniais. Suas festas e tradições mantêm viva a herança cultural brasileira.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-light p-3 text-center border-top">
+        <p>Linkedin: <a href="https://www.linkedin.com/in/pramos1/" target="_blank">Pedro Ramos</a></p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+    </footer>
+    
+<script src="app.js"></script>
 </body>
+
 </html>
