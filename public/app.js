@@ -1,4 +1,3 @@
-// Dados dos passeios
 const dados = [
   {
     id: 1,
@@ -58,7 +57,7 @@ const dados = [
   }
 ];
 
-// Função para criar cards na home
+
 function montarHome() {
   const container = document.querySelector('.row');
   if (!container) return;
@@ -83,13 +82,13 @@ function montarHome() {
   });
 }
 
-// Função para pegar parâmetro da URL
+
 function getQueryParam(param) {
   const urlParams = new URLSearchParams(window.location.search);
   return urlParams.get(param);
 }
 
-// Função para montar página de detalhes
+
 function montarDetalhes() {
   const detalhesContainer = document.getElementById('detalhes-container');
   if (!detalhesContainer) return;
@@ -113,7 +112,6 @@ function montarDetalhes() {
   }
 }
 
-// Detecta em qual página estamos e chama a função correta
 if (document.querySelector('.row')) {
   montarHome();
 } else if (document.getElementById('detalhes-container')) {
